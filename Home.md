@@ -21,4 +21,4 @@ your bot token here
 
 ***
 
-## After that you're all se to run the bot on **Replit**
+## After that you're all set to run the bot on **Replit**
