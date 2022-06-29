@@ -3,7 +3,7 @@
 ***
 
 
-### If you're using other than Glitch or Replit, You don't probably gonna need 2 things.
+### If you're other hosting methods than Replit, You don't probably gonna need 2 things.
 ### Follow my steps to remove them
 
 * Remove the **host.js** file
